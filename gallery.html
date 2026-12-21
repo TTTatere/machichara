@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ギャラリー</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">
+        まちなかキャラクター
+    </a>
+
+    <nav class="nav">
+        <a href="index.html" class="nav-link">ホーム</a>
+        <a href="gallery.html" class="nav-link active">ギャラリー</a>
+        <a href="about.html" class="nav-link">サイトについて</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="gallery-title">
+        <h1>ギャラリー</h1>
+        <p>地域ごとにキャラクターを紹介します。</p>
+    </section>
+
+    <div class="filter-buttons">
+        <button class="filter-button active" data-filter="all">すべて</button>
+        <button class="filter-button" data-filter="yahata">北九州市八幡西区</button>
+        <button class="filter-button" data-filter="kyusandai">九州産業大学周辺</button>
+    </div>
+
+    <section id="gallery">
+
+     
+        <section class="region-section" data-region="yahata">
+            <h2 class="region-title">北九州市八幡西区</h2>
+
+            <div class="gallery-grid">
+
+                <div class="card residential yahata">
+                    <img src="images/dojo_sq.jpg" alt="黒石塾"
+                        data-second-image="images/dojo2_sq.jpg"
+                        data-lat="33.85048"
+                        data-lng="130.74447"
+                        data-url=""
+                        data-comment="地域に根ざした合気道道場です。">
+                    <h2>北九州合気道 合気会 黒石塾</h2>
+                    <p>合気道道場</p>
+                </div>
+
+                <div class="card residential yahata">
+                    <img src="images/watanabe.jpg" alt="わたなべ整形外科"
+                        data-second-image="images/watanabe2.jpg"
+                        data-lat="33.8595838"
+                        data-lng="130.7562466"
+                        data-url="https://watanabeortho.jp/"
+                        data-comment="地域の健康を支える整形外科です。">
+                    <h2>わたなべ整形外科</h2>
+                    <p>病院</p>
+                </div>
+
+                <div class="card residential yahata">
+                    <img src="images/tomi_sq.jpg" alt="たこ焼とみ"
+                        data-second-image="images/tomi2.jpg"
+                        data-lat="33.84932"
+                        data-lng="130.74899"
+                        data-url="https://takoyakitomi.com/"
+                        data-comment="おいしいたこ焼きを楽しめるお店です。">
+                    <h2>たこ焼 とみ</h2>
+                    <p>たこ焼き</p>
+                </div>
+
+                <div class="card urban yahata">
+                    <img src="images/moyai_sq1.jpg" alt="グループホームもやい"
+                        data-second-image="images/moyai2.jpg"
+                        data-lat="33.85108907508934"
+                        data-lng="130.7441028273708"
+                        data-url=""
+                        data-comment="地域に寄り添った暮らしを支えるグループホームです。">
+                    <h2>グループホームもやい</h2>
+                    <p>グループホーム</p>
+                </div>
+
+                <div class="card residential yahata">
+                    <img src="images/matunaka.jpg" alt="まつなが歯科医院"
+                        data-second-image="images/matunaka2.jpg"
+                        data-lat=""
+                        data-lng=""
+                        data-url="https://matsunaka-dc.jp/"
+                        data-comment="地域の歯の健康を支える歯科医院です。">
+                    <h2>まつなが歯科医院</h2>
+                    <p>歯科医院</p>
+                </div>
+
+                <div class="card residential yahata">
+                    <img src="images/aioitaxi2_sq.jpg" alt="相生タクシー"
+                        data-second-image="images/aioitaxi.jpg"
+                        data-lat="33.85308074998072"
+                        data-lng="130.7415677448525"
+                        data-url=""
+                        data-comment="地域の移動を支えるタクシー会社です。">
+                    <h2>相生タクシー</h2>
+                    <p>タクシー</p>
+                </div>
+
+                <div class="card residential yahata">
+                    <img src="images/kathiboshi_sq.jpg" alt="勝ち星弁当"
+                        data-second-image="images/kazusan3.jpg"
+                        data-lat="33.856050"
+                        data-lng="130.747409"
+                        data-url="https://www.kachiben.com/"
+                        data-comment="毎日の食事を彩るお弁当のお店です。">
+                    <h2>勝ち星弁当</h2>
+                    <p>弁当</p>
+                </div>
+
+                <div class="card residential yahata">
+                    <img src="images/kazusan_sq.jpg" alt="カズさんのポテトサラダ"
+                        data-second-image="images/kazusan3.jpg"
+                        data-lat="33.856050"
+                        data-lng="130.747409"
+                        data-url="https://kazunopotesara.com/"
+                        data-comment="こだわりのポテトサラダを楽しめます。">
+                    <h2>カズさんのポテトサラダ</h2>
+                    <p>弁当</p>
+                </div>
+
+                <div class="card residential yahata">
+                    <img src="images/aihome_sq.jpg" alt="アイホーム"
+                        data-second-image="images/ihome2_sq.jpg"
+                        data-lat="33.85107"
+                        data-lng="130.74417"
+                        data-url="https://ihomeestate.com/"
+                        data-comment="地域の暮らしを水道事業で支える会社です。">
+                    <h2>アイホーム</h2>
+                    <p>水道事業会社</p>
+                </div>
+
+                <div class="card residential yahata">
+                    <img src="images/hagumunoakari clinic2_sq.jpg" alt="はぐむのあかりクリニック"
+                        data-second-image="images/hagumunoakari clinic_sq.jpg"
+                        data-lat="33.85752"
+                        data-lng="130.74627"
+                        data-url="https://hagumu-akari.com/"
+                        data-comment="地域の医療を支えるクリニックです。">
+                    <h2>はぐむのあかりクリニック</h2>
+                    <p>病院</p>
+                </div>
+
+                <div class="card residential yahata">
+                    <img src="images/yoshida cl.jpg" alt="耳鼻咽喉科よしだクリニック"
+                        data-second-image="images/yoshida-cl2.jpg"
+                        data-lat="33.84894"
+                        data-lng="130.74754"
+                        data-url="https://www.yoshida-jibika.jp/"
+                        data-comment="耳や鼻、のどの健康を支えるクリニックです。">
+                    <h2>耳鼻咽喉科よしだクリニック</h2>
+                    <p>病院</p>
+                </div>
+
+                <div class="card residential yahata">
+                    <img src="images/eikaiwa_sq.png" alt="アメリカ英会話教室 八幡西校"
+                        data-second-image="images/eikaiwa2.jpg"
+                        data-lat="33.84929"
+                        data-lng="130.74848"
+                        data-url="https://america-eikaiwa.com/"
+                        data-comment="英語を楽しく学べる英会話教室です。">
+                    <h2>アメリカ英会話教室 八幡西校</h2>
+                    <p>英会話教室</p>
+                </div>
+
+                <div class="card residential yahata">
+                    <img src="images/cramcox_sq.jpg" alt="CRAMBOX"
+                        data-lat="33.84215783984654"
+                        data-lng="130.74340197264243"
+                        data-url="https://www.instagram.com/crambox2018/"
+                        data-comment="おいしいドーナツを楽しめるお店です。">
+                    <h2>CRAMBOX</h2>
+                    <p>ドーナツ</p>
+                </div>
+
+                <div class="card residential yahata">
+                    <img src="images/houseclub_sq.jpg" alt="ハウス倶楽部"
+                        data-lat=""
+                        data-lng=""
+                        data-url="https://www.house-club.co.jp/"
+                        data-comment="住まい探しや不動産に関する相談ができる会社です。">
+                    <h2>株式会社 ハウス倶楽部</h2>
+                    <p>不動産</p>
+                </div>
+
+                <div class="card residential yahata">
+                    <img src="images/yamautikoumuten.jpg" alt="山本工務店"
+                        data-lat=""
+                        data-lng=""
+                        data-url="https://www.kensetumap.com/company/454863/profile.php"
+                        data-comment="地域の住まいづくりを支える工務店です。">
+                    <h2>山本工務店</h2>
+                    <p>建築</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 九州産業大学周辺 -->
+        <section class="region-section" data-region="kyusandai">
+            <h2 class="region-title">九州産業大学周辺</h2>
+
+            <div class="gallery-grid">
+
+                <div class="card residential kyusandai">
+                    <img src="images/mishin_sq.jpg" alt="みしん工房"
+                        data-second-image="images/micin2.jpg"
+                        data-lat="33.6736"
+                        data-lng="130.44087"
+                        data-url=""
+                        data-comment="ミシンの販売や相談ができるお店です。">
+                    <h2>みしん工房</h2>
+                    <p>ミシン販売店</p>
+                </div>
+
+                <div class="card residential kyusandai">
+                    <img src="images/janevo_sq.jpg" alt="麻雀Evo"
+                        data-second-image="images/janevo2.jpg"
+                        data-lat="33.67385"
+                        data-lng="130.44061"
+                        data-url="https://www7a.biglobe.ne.jp/~evo/"
+                        data-comment="初心者から楽しめるノーレート麻雀のお店です。">
+                    <h2>実践ノーレート麻雀Evo</h2>
+                    <p>雀荘</p>
+                </div>
+
+                <div class="card residential kyusandai">
+                    <img src="images/danbo_sq.jpg" alt="暖母ワークス"
+                        data-second-image="images/gon2.jpg"
+                        data-lat="33.67601"
+                        data-lng="130.43735"
+                        data-url=""
+                        data-comment="地域に関わる活動を行う団体です。">
+                    <h2>暖母ワークス</h2>
+                    <p>協会・組織</p>
+                </div>
+
+                <div class="card residential kyusandai">
+                    <img src="images/kawakamidobutu_sq.jpg" alt="かわかみ動物病院"
+                        data-second-image="images/kawakami2.jpg"
+                        data-lat="33.67938"
+                        data-lng="130.43652"
+                        data-url="https://kawakami-ah.jp/"
+                        data-comment="大切なペットの健康を支える動物病院です。">
+                    <h2>かわかみ動物病院</h2>
+                    <p>動物病院</p>
+                </div>
+
+                <div class="card residential kyusandai">
+                    <img src="images/gon_sq.jpg" alt="ラーメンGON"
+                        data-second-image="images/gon2.jpg"
+                        data-lat="33.67383"
+                        data-lng="130.44072"
+                        data-url=""
+                        data-comment="おいしいラーメンを楽しめるお店です。">
+                    <h2>ラーメンGON</h2>
+                    <p>飲食店</p>
+                </div>
+
+                <div class="card residential kyusandai">
+                    <img src="images/toriebisu.jpg" alt="とり恵びす"
+                        data-lat="33.66903"
+                        data-lng="130.44319"
+                        data-url="https://www.instagram.com/toriebisu2025/"
+                        data-comment="鶏料理を楽しめるお店です。">
+                    <h2>とり恵びす</h2>
+                    <p>飲食店</p>
+                </div>
+
+                <div class="card residential kyusandai">
+                    <img src="images/ucida_cl.jpg" alt="香住ケ丘うちだクリニック"
+                        data-second-image="images/ucida_cl2.jpg"
+                        data-lat="33.67353180224826"
+                        data-lng="130.44077843959653"
+                        data-url="https://chihaya-hp.kkr.or.jp/cooperate/2808.html"
+                        data-comment="地域の健康を支えるクリニックです。">
+                    <h2>香住ケ丘うちだクリニック</h2>
+                    <p>病院</p>
+                </div>
+
+            </div>
+        </section>
+
+    </section>
+
+</main>
+
+
+<div id="modal" class="modal">
+
+    <div class="modal-content">
+
+        <button type="button" id="modalClose" class="modal-close" aria-label="閉じる">
+            ×
+        </button>
+
+        <div class="modal-images">
+            <img id="modalImg" src="" alt="">
+            <img id="modalImg2" src="" alt="">
+        </div>
+
+     
+        <div class="modal-info">
+
+            <p id="modalComment"></p>
+
+            <a id="modalUrl"
+               href=""
+               target="_blank"
+               rel="noopener noreferrer">
+                公式ホームページはこちら
+            </a>
+
+        </div>
+
+        <div id="mapContainer" class="map-container">
+            <iframe
+                id="googleMap"
+                src=""
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"
+                title="撮影場所のGoogleマップ"
+            ></iframe>
+        </div>
+
+    </div>
+
+</div>
+
+<footer></footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
